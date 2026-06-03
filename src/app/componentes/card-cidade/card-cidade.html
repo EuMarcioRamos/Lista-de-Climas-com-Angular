@@ -1,0 +1,27 @@
+<li class="item">
+    <p class="item-nome">{{ clima().name}}</p>
+
+    <div class="item-info">
+
+      <div class="card-temp-atual">
+        <p class="clima-temp-atual">Temperatura</p>
+        <p class="graus-atual">{{ clima().main.temp }}°C</p>
+      </div>
+
+      <div class="card-temp-max">
+        <p class="clima-temp-max">Temp Max</p>
+        <p class="graus-max">{{ clima().main.temp_max }}°C</p>
+      </div>
+
+      <div class="card-temp-min">
+        <p class="clima-temp-min">Temp Min</p>
+        <p class="graus-min">{{ clima().main.temp_min }}°C</p>
+      </div>
+
+      <div class="card-temp-icon">
+        <p class="clima-temp-icon">Clima</p>
+        <img src="https://openweathermap.org/img/wn/{{ clima().weather[0].icon }}.png"/>
+      </div>
+
+    </div>
+  </li>

@@ -1,0 +1,8 @@
+<app-input-cidade (buscar)="buscarClima($event)"/>
+<div class="lista">
+  <ul id="lista">
+    @for (cidade of cidades(); track cidade.name) {
+      <app-card-cidade [clima]="cidade"/>
+    }
+  </ul>
+</div>

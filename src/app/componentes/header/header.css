@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;700&display=swap');
+
+.header {
+  background: linear-gradient(135deg, #0ea5e9 0%, #0369a1 100%);
+  padding: 32px 36px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 60px rgba(14, 165, 233, 0.15);
+  position: relative;
+  overflow: hidden;
+  color: #e2f0fb;
+  font-family: 'Nunito', sans-serif ;
+}
+
+.header::before {
+    content: '🌍';
+    position: absolute;
+    right: 28px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 64px;
+    opacity: 1;
+}
+
+.header h1 {
+  font-family: 'Rubik', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+a{
+  margin-right: 15px ;
+  text-decoration: none;
+  color: #fff;
+}
